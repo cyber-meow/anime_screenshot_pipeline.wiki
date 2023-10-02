@@ -7,3 +7,7 @@ For the moment, the entire pipeline is split into 7 stage as follows
 1. [Tagging and Captioning](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-5:-Tagging-and-Captioning)
 1. [Folder Arrangement](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-6:-Folder-Arrangement)
 1. [Dataset Balancing](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-7:-Dataset-Balancing)
+
+I also provide in the wiki approximate running time on my own laptop with a RTX 3070 Ti. The command line arguments listed here are not exhaustive. Please use `--help` to get the entire list.
+
+:bulb: In total it takes me a little more than 2 hours to process four episodes (24 mins each).
