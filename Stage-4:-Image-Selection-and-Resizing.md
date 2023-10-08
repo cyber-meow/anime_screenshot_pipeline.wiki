@@ -1,5 +1,3 @@
-## Stage 4: Image Selection and Resizing
-
 **Resize images with characters to training folder with resizing**
 
 - This takes ~1 min per 1k images on my laptop.
