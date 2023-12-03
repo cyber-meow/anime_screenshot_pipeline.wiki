@@ -1,5 +1,3 @@
-# Dataset Organization
-
 After the entire process, you will get the following structure in `/path/to/dataset_dir` if you use the default configuration files and run `booru` and `screenshots` pipelines in parallel.
 
 ```
