@@ -1,3 +1,5 @@
+# Main Arguments
+
 While the script has more than 100 arguments. Most of them can be left untouched. For your reference, I am listing here the most important arguments that you probably want to set yourself. Check the configuration files or run with `--help` to see all the arguments.
 
 ## Configuration Files
@@ -31,14 +33,14 @@ Below are some other general arguments that affect globally how the pipeline is 
 
 **Aliases for different stages**
 
-0: "download"
-1: "extract", "remove_similar", or "remove_duplicates"
-2: "crop"
-3: "classify"
-4: "select"
-5: "tag", "caption", or "tag_and_caption"
-6: "arrange"
-7: "balance" or "compute_multiply"
+0: "download"  
+1: "extract", "remove_similar", or "remove_duplicates"  
+2: "crop"  
+3: "classify"  
+4: "select"  
+5: "tag", "caption", or "tag_and_caption"  
+6: "arrange"  
+7: "balance" or "compute_multiply"  
 
 
 ## Logging
