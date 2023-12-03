@@ -4,7 +4,7 @@
 * Output folder for anime: `/path/to/dataset_dir/intermediate/{extra_path_component}/{image_type}/animes`
 * Output folder for fanarts: `/path/to/dataset_dir/intermediate/{extra_path_component}/{image_type}/raw`
 
-### Anime downloading
+## Anime downloading
 
 We download anime by searching with the keyword "{submitter name} {anime name} {resolution}", and filter by episode number when possible. Torrent is used for downloading, which means that this stage would hang if there were no seeders. Moreover, the parsing of anime name and episode number is hard coded an may not always work. Therefore it could be simpler for you just to download the animes yourself instead of invoking this stage.
 
@@ -18,7 +18,7 @@ We download anime by searching with the keyword "{submitter name} {anime name} {
 **Example usage:** --max_download_episode 10
 
 
-### Farart Downloading
+## Farart Downloading
 
 For now the fanarts are simply downloaded from Danbooru as they come with existing character information. I may add possibility of downloading from other sources later. The downloading can be slow and needs improvement from the waifuc side.
 
