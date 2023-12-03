@@ -1,5 +1,3 @@
-# Main Arguments
-
 While the script has more than 100 arguments. Most of them can be left untouched. For your reference, I am listing here the most important arguments that you probably want to set yourself. Check the configuration files or run with `--help` to see all the arguments.
 
 ## Configuration Files
