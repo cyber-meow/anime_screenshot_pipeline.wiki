@@ -30,7 +30,7 @@ Below are some other general arguments that affect globally how the pipeline is 
 - `start_stage` and `end_stage`: Where to start and where to end. You can use alias if you want.
 
 **Aliases for different stages**
-
+```
 0: "download"  
 1: "extract", "remove_similar", or "remove_duplicates"  
 2: "crop"  
@@ -39,6 +39,7 @@ Below are some other general arguments that affect globally how the pipeline is 
 5: "tag", "caption", or "tag_and_caption"  
 6: "arrange"  
 7: "balance" or "compute_multiply"  
+```
 
 
 ## Logging
