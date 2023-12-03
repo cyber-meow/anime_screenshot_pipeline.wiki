@@ -55,7 +55,7 @@ Some information gets logged to stdout and the log files along the process.
 Of course, it is important to tell the script what to download.
 
 - `anime_name` and `anime_name_booru`: Names to be used respectively for anime and fanart downloading. If the latter is not set it uses the former by default.
-- `character_info_file`: This is an optional csv file providing correspondence between booru character names and the character names you want to use yourself for training. The character names which are not specified insides remain untouched. Alternatively, you can use it to specify characters that you want to download (in which case you can leave the second column empty). Any characters that are not encountered in anime downloading phase will then get downloaded if `--download_for_characters` is specified (or set to `true` in the configuration files).
+- `character_info_file`: Path to an optional csv file providing correspondence between booru character names and the character names you want to use for training. The character names which are not specified insides remain untouched. Alternatively, you can use it to specify characters that you want to download (in which case you can leave the second column empty). Any characters that are not encountered in anime downloading phase will then get downloaded if `--download_for_characters` is specified (or set to `true` in the configuration files).
 
 :bulb: For `booru` pipeline, you can provide only `character_info_file` with neither `anime_name` nor `anime_name_booru` to download for the characters.
 
