@@ -15,7 +15,7 @@ We download anime by searching with the keyword "{submitter name} {anime name} {
 - `anime_resolution`: Anime resolution to use in keyword search. Typical choices are 480, 720, and 1080. Defaults to 720.  
 **Example usage:** --anime_resolution 1080
 - `min_download_episode` and `max_download_episode`: This gives the range of episodes that you want to download. If you want to download all the episodes just leave them as None (the default value).  
-**Example usage:** --max_download_episode 10
+**Example usage:** --min_download_episode 2 --max_download_episode 10
 
 
 ## Farart Downloading
