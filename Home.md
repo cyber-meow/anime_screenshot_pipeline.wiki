@@ -9,4 +9,4 @@ It is recommended to read the Wiki in order, skip the pipeline details, and get 
 - [Stage 6] [Dataset arrangement](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-6:-Dataset-Arrangement)
 - [Stage 7] [Repeat computation for concept balancing](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-7:-Repeat-Computation-for-Concept-Balancing)
 
-I also provide in the wiki approximate running time on my own laptop with a RTX 3070 Ti. 
+I also provide in the wiki approximate running time of each stage on my own laptop with a RTX 3070 Ti. 
