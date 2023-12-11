@@ -8,7 +8,7 @@
 
 **Requirements: `ffmpeg` with [mpdecimate](http://underpop.online.fr/f/ffmpeg/help/mpdecimate.htm.gz) filter; cuda support is optional but highly recommended**
 
-This stage is specific to the `screenshots` pipeline. For the moment being, I directly rely on calling `ffmpeg` command like
+This part is specific to the `screenshots` pipeline. For the moment being, I directly rely on calling `ffmpeg` command like
 
 ```
 file_pattern="${dst_ep_dir}/${prefix}EP$((ep_init+i))_%d.png"
