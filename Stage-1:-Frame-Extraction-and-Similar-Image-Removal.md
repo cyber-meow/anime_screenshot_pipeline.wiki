@@ -1,5 +1,6 @@
 **Extract thousands of frames per episode of 24 minutes and remove similar images**
 
+- If you start from this stage, please set `--src_dir` to the folder containing either the videos (for `screenshots` pipelines) or the raw images (for `booru` pipeline).
 - Output folder: `/path/to/dataset_dir/intermediate/{extra_path_component}/{image_type}/raw`
 - After this stage, you can go over the images to select those you want to keep.
 
@@ -7,7 +8,7 @@
 
 **Requirements: `ffmpeg` with [mpdecimate](http://underpop.online.fr/f/ffmpeg/help/mpdecimate.htm.gz) filter; cuda support is optional but highly recommended**
 
-For the moment being, I directly rely on calling `ffmpeg` command like
+This stage is specific to the `screenshots` pipeline. For the moment being, I directly rely on calling `ffmpeg` command like
 
 ```
 file_pattern="${dst_ep_dir}/${prefix}EP$((ep_init+i))_%d.png"
