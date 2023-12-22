@@ -1,5 +1,8 @@
 This page documents the usage of the two conversion scripts [batch_hcp_convert.py](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/utilities/batch_hcp_convert.py) and [batch_bundle_convert.py](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/utilities/batch_bundle_convert.py).
 
+1. [Batch HCP Convert](#Batch-HCP-Convert)
+1. [Batch Bundle Convert](#Batch-Bundle-Convert)
+
 ## Batch HCP Convert
 
 The script [batch_hcp_convert.py](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/utilities/batch_hcp_convert.py) performs conversion between hcp and sd-webui format. It applies to LoRA, LyCORIS, and full model (for full model only conversion from hcp to webui is implemented).
