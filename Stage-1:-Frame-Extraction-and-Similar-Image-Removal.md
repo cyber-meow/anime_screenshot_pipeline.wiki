@@ -30,7 +30,7 @@ The use of [mpdecimate](http://underpop.online.fr/f/ffmpeg/help/mpdecimate.htm.g
 
 :warning: It is important to ensure that every image has different name at this stage. Otherwise some images will be overwritten later.
 
-## Similar Image Removal
+## Similar image removal
 
 This step uses mobilenetv3_large to detect and remove similar images, reduces dataset size by a factor of 2 to 10 depending on the anime.
 
