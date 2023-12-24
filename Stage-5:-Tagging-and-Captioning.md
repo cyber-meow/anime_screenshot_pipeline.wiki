@@ -33,16 +33,16 @@ The remaining tags are saved to the field `processed_tags` of metadata.
 
 ### Common arguments
 
-- `prune_mode`: This argument defines the strategy for tag pruning. The available options are `character`, `character_core`, `minimal`, and `none`, with the default being `character_core`.
+- `prune_mode`: This argument defines the strategy for tag pruning. The available options are `character`, `character_core`, `minimal`, and `none`, with the default being `character_core`.  
   **Example usage:** --prune_mode character  
   **Description:** Each mode represents a different level of tag pruning:
     - `none`: No pruning is performed, retaining all tags.
     - `minimal`: Only the first two steps mentioned in overview are performed.
     - `character_core`: This mode prunes only the core tags of the relevant characters.
     - `character`: This mode prunes all character-related tags up to `--drop_difficulty`.
-- `blacklist_tags_file`, `overlap_tags_file`, and `character_tags_file`: These arguments specify the paths to the files containing different tag filtering information.
+- `blacklist_tags_file`, `overlap_tags_file`, and `character_tags_file`: These arguments specify the paths to the files containing different tag filtering information.  
   **Example usage:** --blacklist_tags_file path/to/blacklist_tags.txt
-- `process_from_original_tags`: When enabled, the tag processing starts from the original tags instead of previously processed tags.
+- `process_from_original_tags`: When enabled, the tag processing starts from the original tags instead of previously processed tags.  
   **Example usage:** --process_from_original_tags
 - `drop_difficulty`: Determines the difficulty level below which character tags are dropped. Tags with a difficulty level less than this value are added to the drop list, while tags at or above this level are not dropped. The default setting is 2.  
   **Example usage:** --drop_difficulty 1
