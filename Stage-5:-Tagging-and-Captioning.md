@@ -8,7 +8,7 @@
 
 In this phase, we use a publicly available taggers to tag images.
 
-- `tagging_method`: Choose a tagger available in [waifuc](https://github.com/deepghs/waifuc).     Choices are `deepdanbooru`, `wd14_vit`, `wd14_convnext`, `wd14_convnextv2`, `wd14_swinv2`, and `mldanbooru`. Default is `wd14_convnextv2`.  
+- `tagging_method`: Choose a tagger available in [waifuc](https://github.com/deepghs/waifuc). Choices are 'deepdanbooro', 'wd14_vit', 'wd14_convnext', 'wd14_convnextv2', 'wd14_swinv2', and 'mldanbooru'. Default is 'wd14_convnextv2'.  
   **Example usage:** --tagging_method mldanbooru
 - `overwrite_tags`: Overwrite existing tags even if tags exist in metadata.  
   **Example usage:** --overwrite_tags
