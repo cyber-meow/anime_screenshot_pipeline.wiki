@@ -32,7 +32,7 @@ The use of [mpdecimate](http://underpop.online.fr/f/ffmpeg/help/mpdecimate.htm.g
 
 ## Similar image removal
 
-This step uses `mobilenetv3_large` to detect and remove similar images, reduces dataset size by a factor of 2 to 10 depending on the anime.
+This step uses 'mobilenetv3_large' to detect and remove similar images, reduces dataset size by a factor of 2 to 10 depending on the anime.
 
 Since the extracted images can take a lot of place, I have made the decision to combine the two steps and perform removal for each episode independently after its frames are extracted. A final pass is also performed on all the extracted images at the end to remove repeated images in notably OP and ED.
 
