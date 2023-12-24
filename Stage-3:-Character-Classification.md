@@ -44,16 +44,15 @@ There are two arguments that are specific to the use of metadata here.
 - `accept_multiple_candidates`: Force label attribution even when multiple candidates are available. This typically happens to a character that always appear with another specific character, or some  form of a character that is recognized as a character tag in booru.   
   **Example usage:** `--accept_multiple_candidates`
 
+### Clustering
 
-## Clustering
+The initial clustering phase ensures that we include only people who appear with sufficient frequency. The cluster merging phase ensures that we do not end up with too many clusters at the end.
 
-The initial clustering phase ensures that we include only people who appear with sufficient frequency.
-
-- `cluster_merge_threshold`: Cluster merge threshold in character clustering. Default is 0.85.  
-  **Example usage:** `--cluster_merge_threshold 0.75`
 - `cluster_min_samples`: Minimum cluster samples in character clustering. Default is 5.  
   **Example usage:** `--cluster_min_samples 10`
-- `keep_unnamed_clusters`: Keep unnamed clusters when reference images are provided or when characters are available in metadata. Otherwise all images from these clusters are viewed as "noise".  
+- `cluster_merge_threshold`: Cluster merge threshold in character clustering. Default is 0.85.  
+  **Example usage:** `--cluster_merge_threshold 0.75`
+- `keep_unnamed_clusters`: Keep unnamed clusters when reference images are provided or when characters are available in metadata. Otherwise all images from these clusters are viewed as "noise".   
   **Example usage:** `--keep_unnamed_clusters`
 
 ## Extract from noise and final filtering
