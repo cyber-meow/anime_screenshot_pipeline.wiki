@@ -55,7 +55,7 @@ A tag is considered a "core tag" of a character if it frequently appears in imag
   **Example usage:** --compute_core_tag_up_levels 0
 - `core_frequency_thresh`: Sets the minimum frequency threshold for a tag to be considered a core tag. The default value is 0.4.  
   **Example usage:** --core_frequency_thresh 0.5
-- `use_existing_core_tag_file`: When enabled, uses the existing core tag file instead of recomputing the tags.  
+- `use_existing_core_tag_file`: When enabled, uses the existing core tag file instead of recomputing the core tags.  
   **Example usage:** --use_existing_core_tag_file
 - `drop_all_core`: If enabled, all core tags are dropped, overriding the `--drop_difficulty` setting.  
   **Example usage:** --drop_all_core
