@@ -33,7 +33,7 @@ The remaining tags are saved to the field `processed_tags` of metadata.
 
 ### Common arguments
 
-- `pruning_mode`: This argument defines the strategy for tag pruning. The available options are `character`, `character_core`, `minimal`, and `none`, with the default being `character_core`.
+- `prune_mode`: This argument defines the strategy for tag pruning. The available options are `character`, `character_core`, `minimal`, and `none`, with the default being `character_core`.
   **Example usage:** --prune_mode character  
   **Description:** Each mode represents a different level of tag pruning:
     - `none`: No pruning is performed, retaining all tags.
