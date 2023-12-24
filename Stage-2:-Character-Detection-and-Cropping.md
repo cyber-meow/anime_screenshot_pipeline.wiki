@@ -3,6 +3,7 @@
 - If you start from this stage, please set `--src_dir` to the folder containing all the images to process (like the `.../raw` folder from the first stage).
 - Output folder:  `/path/to/dataset_dir/intermediate/{image_type}/cropped`
 
+This stage along with stage 3 allow to identify the characters of each image. Moreover, the cropped images are also included in the dataset unless `--no_cropped_in_dataset` is specified.
 
 ## Command line arguments
 
