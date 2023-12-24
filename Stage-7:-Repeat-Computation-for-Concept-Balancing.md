@@ -5,6 +5,15 @@
 
 I assume that we have multiple types of images. They should be all put in the training folder for this stage to be effective.
 
+## Command line arguments
+
+- `compute_multiply_up_levels`: This argument specifies the number of directory levels to ascend from the rearranged directory when setting the source directory for the compute multiply stage. The default value is 1.  
+  **Example usage:** --compute_multiply_up_levels 0
+- `weight_csv`: This parameter allows the use of a specified CSV file to modify weights during the compute multiply stage.  
+  **Example usage:** --weight_csv path/to/custom_weighting.csv
+- `min_multiply` and `max_multiply`: These two parameters set respectively the minimum and the maximum repeat for each image. The default values are 1 and 100.  
+  **Example usage:** --min_multiply 0.5 --max_multiply 150
+
 ## Technical details
 
 We generate here the `multipy.txt` in each image folder to indicate the number of times that the images of this folder should be used in a repeat, with the goal to balance between different concepts during training.
@@ -31,12 +40,3 @@ For simplicity (and this should be the good practice), assume images are only in
 Now that we have the sampling probability of each image folder, we can compute the weight per image by diving it by the number of images in that image folder. Finally, we convert it into multiply by setting the minimum multiply to `--min_multiply` (default to 1). The argument `--max_multiply` sets a hard limit on the maximum multiply of each image folder above which we clip to this value. After running the command you can check the log file to see if you are satisfied with the generated multiplies/repeats.
 
 :warning: The generated multiplies take float values. However, most trainers do not support float repeats. We may thus need to round these values to integers before launching the training process. This is done in both [flatten_folder.py](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/flatten_folder.py) and [prepare_hcp.py](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/prepare_hcp.py).
-
-## Command line arguments
-
-- `compute_multiply_up_levels`: This argument specifies the number of directory levels to ascend from the rearranged directory when setting the source directory for the compute multiply stage. The default value is 1.  
-  **Example usage:** --compute_multiply_up_levels 0
-- `weight_csv`: This parameter allows the use of a specified CSV file to modify weights during the compute multiply stage.  
-  **Example usage:** --weight_csv path/to/custom_weighting.csv
-- `min_multiply` and `max_multiply`: These two parameters set respectively the minimum and the maximum multiplication factor for each image. The default values are 1 and 100.  
-  **Example usage:** --min_multiply 0.5 --max_multiply 150
