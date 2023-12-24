@@ -1,3 +1,5 @@
+### Getting Started
+
 - [Home](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki)
 - [Dataset Organization](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Dataset-Organization)
 - [Main Arguments](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Main-Arguments)
@@ -6,7 +8,7 @@
 - [Conversion Scripts](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Utilities:-Conversion-Scripts)
 
 ***
-## Pipeline Explained
+### Pipeline Explained
 - [Stage 0] [Anime and fanart downloading](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-0:-Anime-and-Fanart-Downloading)
 - [Stage 1] [Frame extraction and similar image removal](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-1:-Frame-Extraction-and-Similar-Image-Removal)
 - [Stage 2] [Character detection and cropping ](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-2:-Character-Detection-and-Cropping)
