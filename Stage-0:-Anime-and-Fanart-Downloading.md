@@ -1,8 +1,8 @@
 **Automatically download animes and images respectively from nyaa.si and Danbooru**
 
 * `--src_dir` is not relevant here
-* Output folder for anime: `/path/to/dataset_dir/intermediate/{extra_path_component}/{image_type}/animes`
-* Output folder for fanarts: `/path/to/dataset_dir/intermediate/{extra_path_component}/{image_type}/raw`
+* Output folder for anime: `/path/to/dataset_dir/intermediate/{image_type}/animes`
+* Output folder for fanarts: `/path/to/dataset_dir/intermediate/{image_type}/raw`
 
 ## Anime downloading
 
