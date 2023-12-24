@@ -87,7 +87,7 @@ This step consists of tag sorting, optional appending of dropped character tags,
 
 ## Captioning
 
-This step uses tags and other fields to produce captions, saved in `caption` field of metadata.
+This step uses tags and other fields to produce captions, saved both in `caption` field of metadata and as separate `.txt` files.
 
 - `caption_ordering`: Specifies the order in which different information types appear in the caption. The default order is `['npeople', 'character', 'copyright', 'image_type', 'artist', 'rating', 'crop_info', 'tags']`.  
   **Example usage:** --caption_ordering character copyright tags
