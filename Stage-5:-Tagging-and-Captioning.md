@@ -29,7 +29,7 @@ The pruning process goes over a few steps. You can deactivate tag pruning by set
 
 The remaining tags are saved to the field `processed_tags` of metadata.
 
-**Character tag difficulty.** We may want to associate a difficulty level to each character tag depending on how easy they can be learned. This is done in [character_tags.json](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/configs/tag_filtering/character_tags.json), where we consider two difficulty levels: 0 for human-related tags and 1 for furry, mecha, demon, etc.
+**Character tag difficulty.** We may want to associate a difficulty level to each character tag depending on how hard it is to learn the characteristic. This is done in [character_tags.json](https://github.com/cyber-meow/anime_screenshot_pipeline/blob/main/configs/tag_filtering/character_tags.json), where we consider two difficulty levels: 0 for human-related tags and 1 for furry, mecha, demon, etc.
 
 ### Common arguments
 
