@@ -100,9 +100,9 @@ For a complete list of all available arguments for captioning, please refer to t
 
 ### Additional arguments specific to kohya training
 
-- `keep_tokens_sep`: Determines the separator for keep tokens specifically used in Kohya trainer. By default, it uses the value set in `--character_outer_sep`.
+- `keep_tokens_sep`: Determines the separator for keep tokens specifically used in Kohya trainer. By default, it uses the value set in `--character_outer_sep`.  
   **Example usage:** --keep_tokens_sep "|| "
-- `keep_tokens_before`: Specifies the position in the caption where the `keep_tokens_sep` should be placed before. The default setting is 'tags'.
+- `keep_tokens_before`: Specifies the position in the caption where the `keep_tokens_sep` should be placed before. The default setting is 'tags'.  
   **Example usage:** --keep_tokens_before crop_info
 
 ## Manual inspection: Tag and character editing
