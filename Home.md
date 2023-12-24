@@ -1,4 +1,4 @@
-It is recommended to read the Wiki in order, skip the pipeline details, and get to [Start Training](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Start-Training) directly. You can then consult the details of each stage if you want more fine-grained control on some stage of the process (information about stages 1-7 are to be updated).
+It is recommended to read the Wiki in order, skip the pipeline details, and get to [Start Training](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Start-Training) directly. You can then consult the details of each stage if you want more fine-grained control on some stage of the process.
 
 - [Stage 0] [Anime and fanart downloading](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-0:-Anime-and-Fanart-Downloading)
 - [Stage 1] [Frame extraction and similar image removal](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Stage-1:-Frame-Extraction-and-Similar-Image-Removal)
