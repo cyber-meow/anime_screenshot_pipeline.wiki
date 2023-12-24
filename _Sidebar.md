@@ -1,4 +1,4 @@
-### Getting Started
+### Get Started
 
 - [Home](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki)
 - [Dataset Organization](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Dataset-Organization)
