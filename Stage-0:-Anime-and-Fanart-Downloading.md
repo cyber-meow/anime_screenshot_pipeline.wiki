@@ -18,7 +18,7 @@ We download anime by searching with the keyword "{submitter name} {anime name} {
 **Example usage:** --min_download_episode 2 --max_download_episode 10
 
 
-## Farart Downloading
+## Farart downloading
 
 For now the fanarts are simply downloaded from Danbooru as they come with existing character information. I may add possibility of downloading from other sources later. The downloading can be slow and needs improvement from the waifuc side.
 
