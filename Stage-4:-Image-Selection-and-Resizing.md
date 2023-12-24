@@ -34,12 +34,12 @@ The folder names from `.../classified` directory are first read and save in the 
 - `overwrite_emb_init_info`: The file `emb_init.json` is also saved in the output folder at this stage. By default the original content of the file is kept if it exists. With this argument the file is completely overwritten.  
   **Example usage:** --overwrite_emb_init_info
 
-### Arguments specific to `screenshots` pipeline
+### Arguments specific to screenshots pipeline
 
 - `n_anime_reg`: Set the number of images with no characters to include in the dataset. The default number is 500.  
   **Example usage:** --n_anime_reg 1000
 
-### Arguments specific to `booru` pipeline
+### Arguments specific to booru pipeline
 
 - `character_overwrite_uncropped`: Overwrite existing character metadata for uncropped images. This is only relevant for the `booru` pipeline as this is always the case otherwise.  
   **Example usage:** --character_overwrite_uncropped
