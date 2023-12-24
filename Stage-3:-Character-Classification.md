@@ -20,17 +20,17 @@ Nonetheless, even if the model knows how to cluster characters, it does not know
 5. (Optional) Apply a final filtering step to ensure character consistency.
 
 
-## The use of reference directory
+### The use of reference directory
 
 Please refer to [Organization of the Character Reference Directory
 ](https://github.com/cyber-meow/anime_screenshot_pipeline/wiki/Organization-of-the-Character-Reference-Directory) for instructions on how the reference directory should be organized.
 
 - `character_ref_dir`: Directory containing reference character images.  
-  **Example usage:** `--character_ref_dir /path/to/character_ref_dir`
+  **Example usage:** --character_ref_dir /path/to/character_ref_dir
 - `n_add_to_ref_per_character`: Number of additional reference images to add to each character from classification result. Default is 0.  
-  **Example usage:** `--n_add_to_ref_per_character 20`
+  **Example usage:** --n_add_to_ref_per_character 20
 
-## The use of metadata in booru pipeline
+### The use of metadata in booru pipeline
 
 Existing character metadata are only taken into account for the `booru` pipeline. In this case, character metadata are not only utilized to determine the labels for clusters, but also to ensure that character assignment is consistently aligned with these metadata. It is important to note that even with this reliance on metadata, the process of character assignment is still essential for the following two reasons:
 
@@ -40,33 +40,34 @@ Existing character metadata are only taken into account for the `booru` pipeline
 There are two arguments that are specific to the use of metadata here.
 
 - `ignore_character_metadata`: Ignore existing character metadata during classification (only relevant for `booru` pipeline as metadata are always ignored in `screenshots` pipeline).  
-  **Example usage:** `--ignore_character_metadata`
+  **Example usage:** --ignore_character_metadata
 - `accept_multiple_candidates`: Force label attribution even when multiple candidates are available. This typically happens to a character that always appear with another specific character, or some  form of a character that is recognized as a character tag in booru.   
-  **Example usage:** `--accept_multiple_candidates`
+  **Example usage:** --accept_multiple_candidates
+
 
 ### Clustering
 
 The initial clustering phase ensures that we include only people who appear with sufficient frequency. The cluster merging phase ensures that we do not end up with too many clusters at the end.
 
 - `cluster_min_samples`: Minimum cluster samples in character clustering. Default is 5.  
-  **Example usage:** `--cluster_min_samples 10`
+  **Example usage:** --cluster_min_samples 10
 - `cluster_merge_threshold`: Cluster merge threshold in character clustering. Default is 0.85.  
-  **Example usage:** `--cluster_merge_threshold 0.75`
+  **Example usage:** --cluster_merge_threshold 0.75
 - `keep_unnamed_clusters`: Keep unnamed clusters when reference images are provided or when characters are available in metadata. Otherwise all images from these clusters are viewed as "noise".   
-  **Example usage:** `--keep_unnamed_clusters`
+  **Example usage:** --keep_unnamed_clusters
 
-## Extract from noise and final filtering
+### Extract from noise and final filtering
 
 In steps 3 and 5 mentioned in the overview, we may perform extraction to assign unclustered images to existing clusters or labeled classes. Additionally, a final filtering step could be conducted at step 5 to exclude images that significantly differ from others in their respective classes.
 
 - `no_extract_from_noise`: Disable matching character labels for noise images.  
-  **Example usage:** `--no_extract_from_noise`
+  **Example usage:** --no_extract_from_noise
 - `no_filter_characters`: Disable final filtering for character consistency.  
-  **Example usage:** `--no_filter_characters`
+  **Example usage:** --no_filter_characters
 - `same_threshold_rel`: Relative threshold for determining whether images belong to the same cluster for noise extraction and filtering. Default is 0.6.  
-  **Example usage:** `--same_threshold_rel 0.5`
+  **Example usage:** --same_threshold_rel 0.5
 - `same_threshold_abs`: Absolute threshold for determining whether images belong to the same cluster for noise extraction and filtering. Default is 20.  
-  **Example usage:** `--same_threshold_abs 30`
+  **Example usage:** --same_threshold_abs 30
 
 Note that for filtering and noise extraction, it is sufficient to for the number or proportion of "similar" images to be larger than the lower of these two thresholds.
 
