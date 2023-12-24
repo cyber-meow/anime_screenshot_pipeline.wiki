@@ -30,7 +30,7 @@ Please refer to [Organization of the Character Reference Directory
 - `n_add_to_ref_per_character`: Number of additional reference images to add to each character from classification result. Default is 0.  
   **Example usage:** `--n_add_to_ref_per_character 20`
 
-## The use of metadata in booru pipelines
+## The use of metadata in booru pipeline
 
 Existing character metadata are only taken into account for the `booru` pipeline. In this case, character metadata are not only utilized to determine the labels for clusters, but also to ensure that character assignment is consistently aligned with these metadata. It is important to note that even with this reliance on metadata, the process of character assignment is still essential for the following two reasons:
 
@@ -53,7 +53,7 @@ The initial clustering phase ensures that we include only people who appear with
   **Example usage:** `--cluster_merge_threshold 0.75`
 - `cluster_min_samples`: Minimum cluster samples in character clustering. Default is 5.  
   **Example usage:** `--cluster_min_samples 10`
-- `keep_unnamed_clusters`: Keep unnamed clusters when reference images are provided or when characters are available in metadata.  
+- `keep_unnamed_clusters`: Keep unnamed clusters when reference images are provided or when characters are available in metadata. Otherwise all images from these clusters are viewed as "noise".  
   **Example usage:** `--keep_unnamed_clusters`
 
 ## Extract from noise and final filtering
